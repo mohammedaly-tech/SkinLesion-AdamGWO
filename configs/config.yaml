@@ -1,0 +1,11 @@
+
+batch_size: 32
+epochs: 50
+learning_rate: 0.0001
+gwo_population: 10
+dropout_min: 0.2
+dropout_max: 0.5
+l2_min: 1e-5
+l2_max: 1e-3
+early_stopping_patience: 8
+cross_validation_folds: 5
